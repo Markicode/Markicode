@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 Hi, I'm Mark
 
-<!--
-**Markicode/Markicode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a process operator transitioning into backend software development, with a strong focus on C# and ASP.NET Core.
 
-Here are some ideas to get you started:
+Currently I'm building a Library Management API where I practice:
+- Clean Architecture principles
+- RESTful API design
+- Entity Framework Core
+- Explicit error handling with Result patterns
+- Integration testing with xUnit & WebApplicationFactory
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Featured project:
+➡️ Woordenschat – Library Management API (ASP.NET Core)
+
+My goal is to grow into a backend developer role where I can build reliable, well-structured systems.
